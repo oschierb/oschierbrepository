@@ -1,0 +1,49 @@
+<!-- Owen Schierbeck, 12/11/26 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="jsTriviaQuiz.css">
+    <script src="jsTriviaQuiz.js" defer></script>
+    <title>JavaScript Trivia Showdown</title>
+</head>
+<body>
+    <header>
+        <h1>JavaScript Trivia Showdown</h1>
+        <p>Test what you learned in WEB 114</p>
+    </header>
+
+    <main>
+        <section id="start-screen">
+            <h2>Ready to play?</h2>
+            <p>Answer a few questions about JavaScript. Every correct answer is worth 10 points.</p>
+            <button id="start-btn" class="main-btn">Start Game</button>
+        </section>
+
+        <section id="game-screen" class="hidden">
+            <p id="progress">Question 1</p>
+            <p id="score-display">Score: 0</p>
+            <h2 id="question-text">Question goes here</h2>
+
+            <div id="answer-buttons">
+                <button class="answer-btn" data-choice="0">Answer 1</button>
+                <button class="answer-btn" data-choice="1">Answer 2</button>
+                <button class="answer-btn" data-choice="2">Answer 3</button>
+                <button class="answer-btn" data-choice="3">Answer 4</button>
+            </div>
+
+            <p id="feedback"></p>
+            <button id="next-btn" class="main-btn hidden">Next Question</button>
+        </section>
+
+        <section id="end-screen" class="hidden">
+            <h2>Game Over</h2>
+            <p id="final-score"></p>
+            <p id="final-message"></p>
+            <button id="restart-btn" class="main-btn">Play Again</button>
+        </section>
+    </main>
+</body>
+</html>
+<!-- I chose a JavaScript trivia game because it was simple and fit all the requirements. I split the page into three sections: start, game, and results. so the JavaScript can show and hide each screen. I also put data-choice on every answer button so it can tell which one was clicked. -->

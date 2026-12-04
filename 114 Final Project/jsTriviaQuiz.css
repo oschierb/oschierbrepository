@@ -1,0 +1,86 @@
+/* Owen Schierbeck, 12/11/26 */
+
+/* I made the background a weird deep gray purple so it matched with the JavaScript logo color */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #1f1f2b;
+  color: #f5f5f5;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #f7df1e;
+  font-size: 2.2rem;
+  margin-bottom: 5px;
+}
+
+main {
+  max-width: 600px;
+  margin: 20px auto;
+  background-color: #2b2b3b;
+  padding: 25px;
+  border-radius: 14px;
+}
+
+/* JS adds and removes this class to switch screens */
+.hidden {
+  display: none;
+}
+
+button {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.main-btn {
+  background-color: #f7df1e;
+  color: #1f1f2b;
+  padding: 12px 28px;
+  margin-top: 15px;
+}
+
+.answer-btn {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  background-color: #3d3d54;
+  color: #f5f5f5;
+  padding: 14px;
+  margin: 10px 0;
+}
+
+.answer-btn:hover {
+  background-color: #55556f;
+}
+
+/* these come after the hover rule so the colors stay after the answer */
+.answer-btn.correct {
+  background-color: #2e8b57;
+}
+
+.answer-btn.wrong {
+  background-color: #b22222;
+}
+
+#feedback {
+  min-height: 1.5em;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.7rem;
+  }
+
+  main {
+    padding: 15px;
+  }
+}
+
+/* I picked the deep purple-ish gray with the JavaScript yellow because it fits the theme and it's easy to read. I also put everything in one centered box with a max width so it looks good on computer and phone, and I made the answer colors green and red because It's what everyone thinks of when they think of right and wrong. */
