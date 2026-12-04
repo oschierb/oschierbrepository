@@ -105,9 +105,9 @@ function endGame() {
   finalScoreText.textContent = `You got ${correctCount} out of ${questionBank.length} right (${percentage}%) for ${score} points.`;
 
   if (percentage === 100) {
-    finalMessage.textContent = "Perfect score, You're a pro!";
+    finalMessage.textContent = "Perfect score, you're a pro!";
   } else if (percentage >= 60) {
-    finalMessage.textContent = "Nice job, You've almost got it!";
+    finalMessage.textContent = "Nice job, you've almost got it!";
   } else {
     finalMessage.textContent = "Keep practicing, you'll get it next time.";
   }
